@@ -1,1 +1,1 @@
-Alterations made to the Use Case Diagram after completion of the MVP during sprint 1 illustrated needed changes.
+Alterations to the Use Case Diagram after seeing needed changes arise during completion of sprint 1 and the creation of the Minimum Viable Product
