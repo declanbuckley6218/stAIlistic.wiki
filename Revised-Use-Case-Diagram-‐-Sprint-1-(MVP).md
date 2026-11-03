@@ -1,0 +1,1 @@
+Alterations made to the Use Case Diagram after completion of the MVP during sprint 1 illustrated needed changes.
