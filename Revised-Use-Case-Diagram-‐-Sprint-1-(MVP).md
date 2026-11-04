@@ -1,2 +1,3 @@
-Alterations to the Use Case Diagram after seeing needed changes arise during completion of sprint 1 and the creation of the Minimum Viable Product
+Alterations to the Use Case Diagram after seeing needed changes arise during completion of sprint 1 and the creation of the Minimum Viable Product.
+The change was completed in [Landing Page, Log-In/SignUp Dialogue](https://github.com/declanbuckley6218/stAIlistic/issues/15)
 <img width="1020" height="511" alt="image" src="https://github.com/user-attachments/assets/24feff01-e10c-4989-8d09-ed04a80b7ea6" />
