@@ -1,0 +1,1 @@
+The files for the MVP source code where created by the contributors of the project. It entails components, pages, layouts and folders for routing. The tech stack is TypeScript (.tsx), Bun and Next.js.
