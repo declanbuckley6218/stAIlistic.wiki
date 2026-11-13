@@ -5,7 +5,8 @@ Change logs:
 Technology used:
 - Next.js, React, TypeScript, Tailwind
 - Oracle database with the oracledb driver, called through Next.js server actions
-- Mermaid for the design diagrams
+- Mermaid & Lucid for the design diagrams
+- GitHub for version control and merging work
 - Patterns: service layer (wardrobeService.ts), repository (wardrobeRepository.ts), controller (WardrobeController.ts)
 
 
@@ -13,7 +14,7 @@ Contributions and Design Decisions:
 Work was split on based on previous sprint and what each person help create mock ups for.
 1. Rahul Sharma - Add button (Upload Clothing Item), issue #26, PR #27, 100%.
 2. Spandan Khadka - Edit Button (Edit Clothing Item) 100%
-3. Declan Buckley - Retrieval from DB, Search and Filtering 100%
+3. Declan Buckley - Creation of DB, Retrieval from DB, Search and Filtering - Issue #8, PR #28, 100%
 
 
 Design Decisions (In /docs):
@@ -34,7 +35,7 @@ Software Reuse:
    - Reuse was beneficial because we already had the foundation, so we could build this feature with few code changes.
 3. Retrieval from DB & Filtering (Declan)
    - UI Components.
-   - Existing filter toggles
+   - Existing filter toggles (adapted to work)
    - ClothingItem Interface
    - Wardrobe grid to serve the items from DB.
-   - Reuse helped not having spend too much on the frontend and rather focus on the actually DB connection since we already the UI that could be reused.
+   - Reuse helped not having spend too much on the frontend and rather focus on the actually DB connection and implementation of logic to enable         searching since we already the UI that could be reused. One struggle was trying to implement the same search bar into a different page as it didn't align as well, so a similar, adjusted version was used.
