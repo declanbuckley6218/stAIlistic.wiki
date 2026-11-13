@@ -1,9 +1,10 @@
 Change logs:
-- Work split changed from one layer per person to one button per person, each with all three layers.
+- Work split changed from one layer per person to one button per person, each with all three layers. Nov 11, we renamed issues #8 and #26 and created #28.
+- The Add button first saved through FastAPI. After the Oracle DB was connected, it was changed to Next.js
 
 Technology used:
 - Next.js, React, TypeScript, Tailwind
-- FastAPI for the POST /items endpoint
+- Oracle database with the oracledb driver, called through Next.js server actions
 - Mermaid for the design diagrams
 - Patterns: service layer (wardrobeService.ts holds the rules), repository (wardrobeRepository.ts holds the logic of how an item is saved)
 
@@ -23,7 +24,7 @@ https://github.com/declanbuckley6218/stAIlistic/tree/main/docs/diagrams
 Software Reuse:
 1. Add button (Rahul):
    - Button and Input from components/ui
-   - FastAPI CORSMiddleware (https://fastapi.tiangolo.com/tutorial/cors/)
+   - Spandan's update function in WardrobeDatabaseService.ts, used as the model for the insert
    - The ClothingItem interface from types/wardrobe.ts and the existing WardrobeGrid to show the new item
    - How reuse helped: the form matches the page and the grid needed no change.
 2. Edit Button (Spandan):
