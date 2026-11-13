@@ -6,7 +6,7 @@ Technology used:
 - Next.js, React, TypeScript, Tailwind
 - Oracle database with the oracledb driver, called through Next.js server actions
 - Mermaid for the design diagrams
-- Patterns: service layer (wardrobeService.ts holds the rules), repository (wardrobeRepository.ts holds the logic of how an item is saved)
+- Patterns: service layer (wardrobeService.ts), repository (wardrobeRepository.ts), controller (WardrobeController.ts)
 
 
 Contributions and Design Decisions:
