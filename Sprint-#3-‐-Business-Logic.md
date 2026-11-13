@@ -15,7 +15,7 @@ Contributions and Design Decisions:
 Work was split on based on previous sprint and what each person help create mock ups for.
 1. Rahul Sharma - Add button (Upload Clothing Item), issue #26, PR #27, 100%.
 2. Spandan Khadka - Edit Button (Edit Clothing Item) 100%
-3. Declan Buckley - Creation of DB, Retrieval from DB, Search and Filtering - Issue #8, PR #28, 100%
+3. Declan Buckley - Creation of DB, Retrieval from DB, Search and Filtering - Issue #8, PR #29, 100%
 
 
 Design Decisions (In /docs):
