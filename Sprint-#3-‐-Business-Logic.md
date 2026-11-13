@@ -3,7 +3,8 @@ Change logs:
 - The Add button first saved through FastAPI. After the Oracle DB was connected, it was changed to Next.js
 
 Technology used:
-- Next.js, React, TypeScript, Tailwind
+- Next.js, React, TypeScript, Tailwind, bun
+- SQLDeveloper
 - Oracle database with the oracledb driver, called through Next.js server actions
 - Mermaid & Lucid for the design diagrams
 - GitHub for version control and merging work
