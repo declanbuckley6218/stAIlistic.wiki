@@ -9,11 +9,14 @@ Technology used:
 
 
 Contributions and Design Decisions:
+Work was split on based on previous sprint and what each person help create mock ups for.
 1. Rahul Sharma - Add button (Upload Clothing Item), issue #26, PR #27, 100%.
-   - Design: docs/diagrams/add-button.md (conceptual class, detailed class, two sequence diagrams)
-   - Verified by Spandan in PR #27.
+2. Spandan Khadka - Edit Button (Edit Clothing Item) 100%
+3. Declan Buckley - Retrieval from DB, Search and Filtering 100%
+
 
 Design Decisions (In /docs):
+
 https://github.com/declanbuckley6218/stAIlistic/tree/main/docs/diagrams
 
 
@@ -28,4 +31,9 @@ Software Reuse:
    - The UploadDialog layout, reused for EditDialog
    - The ClothingItem interface from types/wardrobe.ts and the existing WardrobeGrid to show the updated item
    - Reuse was beneficial because we already had the foundation, so we could build this feature with few code changes.
-
+3. Retrieval from DB & Filtering (Declan)
+   - UI Components.
+   - Existing filter toggles
+   - ClothingItem Interface
+   - Wardrobe grid to serve the items from DB.
+   - Reuse helped not having spend too much on the frontend and rather focus on the actually DB connection since we already the UI that could be reused.
