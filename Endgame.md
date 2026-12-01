@@ -24,7 +24,15 @@ Work was split on based on previous sprint and what each person help create mock
 https://github.com/declanbuckley6218/stAIlistic/blob/main/docs/diagrams/ai-outfit.md
 
 # Software Reuse
-There were several components and pieces of code reused to make the development easier. To name a few, the buttons for all wardrobe and outfit uploading and creating are the same re-used component, the search bars on the pages and in the dashboard are reused, the page column headers and reused, the search logic is almost identical wherever implemented. Code reuse made the progression of coding exponentially increase in speed as it was far easier to get things done not only understanding what needed to happen but also just being abele to rinse and repeat without starting form scratch. There were sometimes issues when it came to making things apply accurately were reused but a much simpler issue than having nothing to start with.
+There were several components and pieces of code reused to make the development easier. 
+To name a few:
+a. The button for all wardrobe and outfit uploading and creating are the same reused <Button> component
+b. The search bars on the pages and in the dashboard
+c. The page column headers 
+d. The search logic is almost identical wherever implemented
+e. The search bars and filters are all one component
+
+  Code reuse made the progression of coding exponentially increase in speed as it was far easier to get things done not only understanding what needed to happen but also just being abele to rinse and repeat without starting form scratch. There were sometimes issues when it came to making things apply accurately were reused but a much simpler issue than having nothing to start with.
 
 # Agreement minutes with the GTA
 
