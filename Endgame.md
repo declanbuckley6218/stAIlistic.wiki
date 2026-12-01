@@ -19,7 +19,7 @@ Work was split on based on previous sprint and what each person help create mock
 2. Rahul Sharma - Patriot AI Integration and creating outfit generator - Issue #42 PR #43
 3. Declan Buckley - Created outfitter page, revamped dashboard to look like other pages and major appearances change. Issue #38 PR #39& 44
 
-## Design Decisions (In /docs):
+### Design Decisions (In /docs):
 
 https://github.com/declanbuckley6218/stAIlistic/blob/main/docs/diagrams/ai-outfit.md
 
