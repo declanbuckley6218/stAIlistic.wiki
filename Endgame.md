@@ -6,14 +6,24 @@ changes.
 
 # Technology used
 
-Briefly discuss the technologies that you have used (language, platform, patterns, etc.).
+* Next.js, React, TypeScript, Tailwind, bun
+* SQLDeveloper
+* Oracle database with the oracledb driver, called through Next.js server actions
+* PatriotAI for AI generation.
+* Mermaid & Lucid for the design diagrams
+* GitHub for version control and merging work
+* Patterns: service layer (wardrobeService.ts), repository (wardrobeRepository.ts), controller (WardrobeController.ts)
 
 # Contributions and Design Decisions
 
-Describe how the work was distributed for development purposes and mention who
-implemented each piece and based on which design documents and their source code.
-If multiple people have worked on one piece, document the % of contribution of each
-member with respect to that piece.
+Work was split on based on previous sprint and what each person help create mock ups for.
+1. Spandan Khadka - User authentication (signin,signup, & logout) and adding a shared layout(sidebar) to all the pages. Issue #36 & #40 PR #37 & 41.
+2. Rahul Sharma - Patriot AI Integration and creating outfit generator - Issue #42 PR #43
+3. Declan Buckley - Created outfitter page, revamped dashboard to look like other pages and major appearances change. Issue #38 PR #39& 44
+
+## Design Decisions (In /docs):
+
+https://github.com/declanbuckley6218/stAIlistic/blob/main/docs/diagrams/ai-outfit.md
 
 # Software Reuse
 
