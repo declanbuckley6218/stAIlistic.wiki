@@ -1,8 +1,6 @@
 # Change Log
 
-Document the changes if any to your requirements, architecture, and/or design. Briefly
-discuss when those changes were identified and how your team accommodated those
-changes.
+We changed how we handled the AI calls, rather then each call sending a images of all the clothes, it instead just sends a array that contains information about a user wardrobe. We identified this change when testing with PatriotAI and we realized sending images were too inefficient.  This change,from images to a array, makes the calls be faster and cheaper to run.  
 
 # Technology used
 
@@ -34,8 +32,7 @@ reuse was beneficial (why/why not).
 
 # Agreement minutes with the GTA
 
-Write down what you agreed with the GTA, including the feature (issue number) and
-changes needed to meet this sprint instructions.
+We agreed that our main feature for this sprint will be a AI generation feature, issue #42. This was successfully implemented in this sprint.
 
 # Takeaways from UX design, software design and implementation
 
