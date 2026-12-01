@@ -44,3 +44,7 @@ Provide details on how UX design refined your product. You must indicate and jus
 least three in screenshots of your product.
 Additionally, provide two examples where your team identified a problem during design
 rather than implementation. Include documentation screenshots.
+
+# Next for our product
+
+The next step to our product isrefining the AI feature we currently have. The outfitter generator currently relies on the user providing good information about their clothing item, this could be made easier for the user by making it so every time a user uploads a clothing, a AI provides details about the clothing so the user doesn't have to worry about it.
