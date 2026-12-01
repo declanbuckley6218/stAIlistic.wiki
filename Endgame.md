@@ -26,11 +26,11 @@ https://github.com/declanbuckley6218/stAIlistic/blob/main/docs/diagrams/ai-outfi
 # Software Reuse
 There were several components and pieces of code reused to make the development easier. 
 To name a few:
-a. The button for all wardrobe and outfit uploading and creating are the same reused <Button> component
-b. The search bars on the pages and in the dashboard
-c. The page column headers 
-d. The search logic is almost identical wherever implemented
-e. The search bars and filters are all one component
+* a. The button for all wardrobe and outfit uploading and creating are the same reused <Button> component
+* b. The search bars on the pages and in the dashboard
+* c. The page column headers 
+* d. The search logic is almost identical wherever implemented
+* e. The search bars and filters are all one component
 
   Code reuse made the progression of coding exponentially increase in speed as it was far easier to get things done not only understanding what needed to happen but also just being abele to rinse and repeat without starting form scratch. There were sometimes issues when it came to making things apply accurately were reused but a much simpler issue than having nothing to start with.
 
