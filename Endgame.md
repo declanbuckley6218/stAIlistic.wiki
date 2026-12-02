@@ -28,7 +28,9 @@ Work was split on based on previous sprint and what each person help create mock
 ### Design Decisions (In /docs):
 
 https://github.com/declanbuckley6218/stAIlistic/tree/main/docs/diagrams
-- AI outfit generation (Rahul): ai-outfit.md
+- AI outfit generation (Rahul): ai-outfit.md - reviewed in PR #43
+- Login, sign up and logout (Spandan): AuthDiagram.md - PR #46
+- Outfitter page (Declan): FinalSprintDiagramsDeclan.md - PR #45
 
 # Software Reuse
 There were several components and pieces of code reused to make the development easier. 
