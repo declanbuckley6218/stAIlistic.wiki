@@ -1,6 +1,6 @@
 # Change Log
 
-1. AI request: we first planned to send a photo of every clothing item to the AI. Now we send a list with each item's name, type, color, material and tags. The text list is much faster and cheaper, while using images would be slow and would use too many tokens on Patriot AI.
+1. AI request: we first planned to send a photo of every clothing item to the AI. Now we send a list with each item's name, type, color, material and tags. The text list is much faster and cheaper, while using images would be slow and would use too many tokens on Patriot AI. We identified this at the start of this sprint while testing with Patriot AI.
 
 # Technology used
 
@@ -52,7 +52,7 @@ Outside code:
 
 # Agreement minutes with the GTA
 
-We showed the GTA the pending work from the last sprint during the last meeting, and also showed the more detailed wardrobe card and delete button.
+We showed the GTA the pending work from the last sprint during the last meeting (November 20), and also showed the more detailed wardrobe card and delete button.
 For this final sprint, we agreed that our main feature will be AI outfit generation on the outfits page (issue #42), together with the outfit page (#38). 
 - All data comes from the database, nothing hard coded. Clothes and outfits can be changed by the user and are saved.
 - AI through Patriot AI.
@@ -61,6 +61,8 @@ For this final sprint, we agreed that our main feature will be AI outfit generat
 
 UX (the Ask AI box in the outfit form)
 The Generate button first did nothing. Now it opens the form with one extra box that asks "what should I wear for this occasion?". The user only picks an occasion. The question and the AI answer are shown as text, and the user can still change anything before saving. This keeps the user in control and does not add a new page to learn.
+<img width="2600" height="1440" alt="1-ux-sidebar-navigation" src="https://github.com/user-attachments/assets/85509c13-3334-418c-a76f-a6fd89f2b1f6" />
+<img width="2600" height="1440" alt="2-ux-ask-ai-box" src="https://github.com/user-attachments/assets/e3afdab0-09b7-479b-96ba-bf409809fea9" />
 
 Problems found during design -
 1. An outfit needs at least 3 items. The second sequence diagram (ai-outfit.md) covers a wardrobe with fewer than 3 items, so the AI is never called and the form shows a message instead.
