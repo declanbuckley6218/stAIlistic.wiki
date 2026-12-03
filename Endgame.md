@@ -60,11 +60,24 @@ For this final sprint, we agreed that our main feature will be AI outfit generat
 - AI through Patriot AI.
 
 # Takeaways from UX design, software design and implementation
+UX design Take: 
 
 UX (the Ask AI box in the outfit form)
 The Generate button first did nothing. Now it opens the form with one extra box that asks "what should I wear for this occasion?". The user only picks an occasion. The question and the AI answer are shown as text, and the user can still change anything before saving. This keeps the user in control and does not add a new page to learn.
 <img width="2600" height="1440" alt="1-ux-sidebar-navigation" src="https://github.com/user-attachments/assets/85509c13-3334-418c-a76f-a6fd89f2b1f6" />
 <img width="2600" height="1440" alt="2-ux-ask-ai-box" src="https://github.com/user-attachments/assets/e3afdab0-09b7-479b-96ba-bf409809fea9" />
+
+Software Design Takeaway:
+* Splitting the app into the Ul, the controllers and services, and the database kept things organized as we added more features.
+* Each layer had its own job, so it was easier to divide work across the team
+* We could change one layer without breaking the others, like adding real user accounts without rewriting every page
+* It took more classes and setup at the start, but adding features later was a lot easier
+
+Software Implementation Takeaway:
+* Building reusable components early kept the app consistent and saved us from writing the same code twice
+* Connecting the frontend to the database was where most of our bugs came from, so we tested those parts the most
+* Retesting the main features after big changes caught bugs we wouldn't have noticed.
+* Shortcuts like hardcoding "user 1" helped us move fast early, but we had to go back and clean them up
 
 Problems found during design -
 1. An outfit needs at least 3 items. The second sequence diagram (ai-outfit.md) covers a wardrobe with fewer than 3 items, so the AI is never called and the form shows a message instead.
